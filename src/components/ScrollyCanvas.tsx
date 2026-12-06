@@ -12,7 +12,7 @@ export default function ScrollyCanvas({ scrollProgress }: ScrollyCanvasProps) {
   const imagesRef = useRef<HTMLImageElement[]>([]);
   const [imagesLoaded, setImagesLoaded] = useState(0);
   const [isPreloaded, setIsPreloaded] = useState(false);
-  const TOTAL_FRAMES = 96;
+  const TOTAL_FRAMES = 150;
 
   // Preload Images
   useEffect(() => {
@@ -21,9 +21,9 @@ export default function ScrollyCanvas({ scrollProgress }: ScrollyCanvasProps) {
 
     for (let i = 0; i < TOTAL_FRAMES; i++) {
       const img = new Image();
-      // Format: frame_00_delay-0.042s.png to frame_95_delay-0.042s.png (0-indexed, padded to 2 digits)
-      const frameIndex = i.toString().padStart(2, "0");
-      const filename = `frame_${frameIndex}_delay-0.042s.png`;
+      // Format: frame_000_delay-0.033s.jpg to frame_149_delay-0.033s.jpg (0-indexed, padded to 3 digits)
+      const frameIndex = i.toString().padStart(3, "0");
+      const filename = `frame_${frameIndex}_delay-0.033s.jpg`;
       img.src = `/sequence/${filename}`;
       
       img.onload = () => {
@@ -88,28 +88,6 @@ export default function ScrollyCanvas({ scrollProgress }: ScrollyCanvasProps) {
       ctx.imageSmoothingQuality = "high";
       ctx.clearRect(0, 0, canvasWidth, canvasHeight);
       ctx.drawImage(img, drawX, drawY, drawWidth, drawHeight);
-
-      // Patch the Gemini AI watermark in the sequence frames
-      const patchW = imgWidth * 0.055;
-      const patchH = imgHeight * 0.095;
-      const sourceX = imgWidth * 0.80;
-      const sourceY = imgHeight * 0.785;
-      const targetX = imgWidth * 0.88;
-      const targetY = imgHeight * 0.785;
-
-      const scaleX = drawWidth / imgWidth;
-      const scaleY = drawHeight / imgHeight;
-
-      const canvasTargetX = drawX + targetX * scaleX;
-      const canvasTargetY = drawY + targetY * scaleY;
-      const canvasPatchW = patchW * scaleX;
-      const canvasPatchH = patchH * scaleY;
-
-      ctx.drawImage(
-        img,
-        sourceX, sourceY, patchW, patchH,
-        canvasTargetX, canvasTargetY, canvasPatchW, canvasPatchH
-      );
     }
   };
 

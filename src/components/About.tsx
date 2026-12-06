@@ -4,16 +4,16 @@ import { motion } from "framer-motion";
 import { User, Tag, FileText, Download, Code2, LineChart, Database, MapPin, Mail, Phone, ExternalLink } from "lucide-react";
 
 const CORE_COMPETENCIES = [
-  "Ecosystem representation & 30x30 targets",
+  "Ecosystem representation & 30x30 planning",
   "Global Biodiversity Framework (GBF Target 3)",
-  "Species Protection Index & indicator design",
-  "Trans-boundary climate range shifts (270 vertebrates)",
+  "Tools to decide where to protect next",
+  "Where 270 Appalachian vertebrates move by 2050",
   "PAD-US & protected area gap analysis",
-  "Quasi-experimental matching & null models",
+  "Climate adaptation & refugia planning",
   "Federal regulatory comments & CWA / NEPA policy",
   "Multi-jurisdiction governance (HHI & Pielou)",
-  "Circuitscape & spatial connectivity",
-  "Executive briefings & stakeholder translation",
+  "Circuitscape & corridor connectivity",
+  "Co-production & partner decision support",
   "Automated QA data pipelines (R & Python)",
   "ISO 14001 & EPA disclosure standards",
 ];
@@ -76,10 +76,10 @@ export default function About() {
 
           {/* Resume Summary Text */}
           <p className="text-base md:text-xl font-light text-white/95 leading-relaxed mb-5">
-            Ph.D. candidate in <strong className="font-semibold text-emerald-300">Ecology and Evolutionary Biology</strong> at the University of Tennessee, Knoxville, working with Paul Armsworth (defending May 2027), finishing a concurrent M.S. in Ecology and graduate policy training at UTK’s Baker School of Public Policy and Public Affairs.
+            Ph.D. candidate in <strong className="font-semibold text-emerald-300">Ecology and Evolutionary Biology</strong> at the University of Tennessee, Knoxville, working with Paul Armsworth (defending April 2027), finishing a concurrent M.S. in Ecology and graduate policy training at UTK’s Baker School of Public Policy and Public Affairs.
           </p>
           <p className="text-base md:text-lg font-light text-white/85 leading-relaxed mb-5">
-            Specializes in <strong className="font-semibold text-emerald-300">spatial ecology, biodiversity indicators, ecosystem representation, and conservation policy</strong>. Evaluates whether ecosystem-level and species-level protection tell the same story, developing ecosystem counterparts to global indicators (like the Species Protection Index for Target 3 of the Global Biodiversity Framework), and modeling trans-boundary climate migration across 13 Appalachian states.
+            <strong className="font-semibold text-emerald-300">I build the evidence base for where nature needs room to move as climate changes</strong>: ecosystem representation, climate-driven range shifts, and protected-area adaptation planning across the U.S. and UNESCO biosphere regions. Through <strong className="font-semibold text-white">co-production with managers and partners</strong>, I translate actionable science into decision-support tools agencies, land trusts, and biosphere sites can use to decide where to protect next.
           </p>
           <p className="text-sm md:text-base font-light text-[#86868b] leading-relaxed mb-8">
             Pre-doctoral background: integrated B.S.–M.S. in Biological Sciences at IISER Kolkata (top 1% national INSPIRE Scholar), with research stints at the Indian Institute of Science (IISc Bangalore), the Manipal Centre for Natural Sciences, and the University of Western Australia (Perth), alongside botanical and ecological fieldwork across the Western Ghats and the Great Smoky Mountains.
@@ -89,7 +89,7 @@ export default function About() {
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 py-4 px-5 rounded-xl bg-white/[0.03] border border-white/5 text-xs text-zinc-300 mb-10 font-mono">
             <span className="flex items-center gap-1.5 text-emerald-300 font-medium">
               <MapPin className="w-3.5 h-3.5 text-emerald-400" />
-              Knoxville, TN • Defending May 2027 • Available Summer/Fall 2027
+              Knoxville, TN • Defending April 2027 • Available Summer/Fall 2027
             </span>
             <a href="mailto:vkenned2@vols.utk.edu" className="flex items-center gap-1.5 hover:text-emerald-300 transition-colors">
               <Mail className="w-3.5 h-3.5 text-emerald-400" />

@@ -14,6 +14,7 @@ interface NavItem {
 
 const NAV_ITEMS: NavItem[] = [
   { name: "About", href: "/#about", id: "about" },
+  { name: "Biosphere", href: "/#biosphere", id: "biosphere" },
   { name: "Experience", href: "/#experience", id: "experience" },
   { name: "Teaching", href: "/#teaching", id: "teaching" },
   { name: "Awards", href: "/#awards", id: "awards" },
@@ -46,6 +47,7 @@ export default function Navbar() {
       // Track active section among visible sections
       const sections = [
         { id: "about", el: document.getElementById("about") },
+        { id: "biosphere", el: document.getElementById("biosphere") },
         { id: "experience", el: document.getElementById("experience") },
         { id: "teaching", el: document.getElementById("teaching") },
         { id: "awards", el: document.getElementById("awards") },
