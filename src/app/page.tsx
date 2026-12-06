@@ -5,6 +5,7 @@ import { useRef } from "react";
 import ScrollyCanvas from "@/components/ScrollyCanvas";
 import Overlay from "@/components/Overlay";
 import About from "@/components/About";
+import BiosphereUNESCO from "@/components/BiosphereUNESCO";
 import NewsFeature from "@/components/NewsFeature";
 import Experience from "@/components/Experience";
 import Teaching from "@/components/Teaching";
@@ -32,6 +33,9 @@ export default function Home() {
 
       {/* About & Focus Areas Section */}
       <About />
+
+      {/* Biosphere & UNESCO Section */}
+      <BiosphereUNESCO />
 
       {/* Featured Press / Recently in the News Section */}
       <NewsFeature />

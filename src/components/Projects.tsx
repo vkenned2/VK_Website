@@ -14,31 +14,42 @@ interface Project {
   tags: string[];
   image: string;
   link: string;
+  comingSoon?: boolean;
 }
 
 const PROJECTS: Project[] = [
   {
     id: "01",
-    title: "National Ecosystem Representation & 30x30 Benchmark (GBF Target 3)",
-    category: "Conservation Indicators & Spatial Policy",
+    title: "Room to Move: Will U.S. Biosphere Regions Keep Their Climates?",
+    category: "Decision Support & Biosphere Adaptation",
+    year: "2026",
+    description: "How biosphere regions can plan for climate refugia: an interactive climate-adaptation screening of all 28 U.S. biosphere regions, buffer zones, and transition zones using LOCA2 CMIP6 projections.",
+    tags: ["USBN Biosphere Regions", "Buffer Zones", "Climate Refugia", "LOCA2 CMIP6", "Interactive Tool"],
+    image: "/projects/room-to-move-biosphere-map.jpg",
+    link: "/projects/room-to-move-biosphere-dashboard",
+  },
+  {
+    id: "02",
+    title: "National Ecosystem Representation & 30x30 Decision Support (GBF Target 3)",
+    category: "Actionable Science & Conservation Policy",
     year: "2022–Present",
-    description: "Evaluated 210 USNVC ecosystem groups across PAD-US to benchmark GBF Target 3; revealed severe geographic bias (Western 4.1x, Eastern 3.3x vs Great Plains) and metric sensitivity.",
-    tags: ["GBF Target 3", "210 Ecosystems", "PAD-US v4.1", "NatureServe & USGS", "Slope 0.86"],
+    description: "Tools managers and partners can use to decide where to protect next: evaluated 210 USNVC ecosystem groups across PAD-US, revealing geographic bias (Western 4.1x, Eastern 3.3x vs Great Plains) and target sensitivity.",
+    tags: ["GBF Target 3", "210 Ecosystems", "PAD-US v4.1", "NatureServe & USGS", "Co-Production"],
     image: "/projects/us-representation-analysis.png",
     link: "/projects/us-nationwide-representation-analysis-quality-framework",
   },
   {
-    id: "02",
-    title: "Appalachian Climate Range Shifts & Multi-State Governance",
-    category: "Spatial Modeling & Multi-Jurisdiction Policy",
+    id: "03",
+    title: "Where Will 270 Appalachian Vertebrates Need to Move by 2050?",
+    category: "Adaptation Planning & Corridor Governance",
     year: "2024–2026",
-    description: "Modeled shifting conservation responsibility across 13 Appalachian states for 270 vertebrates under 13 climate models and 4 SSP scenarios through 2050.",
-    tags: ["270 Vertebrates", "13 Climate Models", "Circuitscape", "HHI & Pielou", "IALE Keynote 2026"],
+    description: "Where will 270 Appalachian vertebrates need to move by 2050, and which protected areas and state boundaries stand in the way? Built for state wildlife action plans, land trusts, and corridor planning.",
+    tags: ["270 Vertebrates", "State Wildlife Action Plans", "Land Trusts", "Circuitscape", "IALE Keynote 2026"],
     image: "/projects/appalachian-modeling.jpg",
     link: "/projects/distributional-policy-measurement-jurisdiction-attribution",
   },
   {
-    id: "03",
+    id: "04",
     title: "Federal Environmental Policy, Permitting Compliance & Statutory Analysis",
     category: "Environmental Law & Regulatory Comment",
     year: "2023–Present",
@@ -48,7 +59,7 @@ const PROJECTS: Project[] = [
     link: "/projects/environmental-policy-tribal-comanagement-leadership",
   },
   {
-    id: "04",
+    id: "05",
     title: "NWF EcoLeaders Platform Strategy & Conservation Analytics",
     category: "Behavioral Analytics & Conservation Leadership",
     year: "2025",
@@ -58,7 +69,7 @@ const PROJECTS: Project[] = [
     link: "/projects/nwf-ecoleader-fellowship",
   },
   {
-    id: "05",
+    id: "06",
     title: "AI Adoption Parity Index & Exposure-Adjusted Distributions",
     category: "Open Analysis & Causal Metrics",
     year: "2026",
@@ -68,7 +79,7 @@ const PROJECTS: Project[] = [
     link: "/projects/ai-adoption-parity-index",
   },
   {
-    id: "06",
+    id: "07",
     title: "Applied AI Systems, Scientific ML Pipelines & Technical Enablement",
     category: "Applied AI & Scientific Computing",
     year: "2024–2025",
@@ -97,7 +108,7 @@ export default function Projects() {
             </h2>
           </div>
           <p className="text-[#86868b] text-sm md:text-base max-w-sm font-light">
-            A curated portfolio of ecosystem representation benchmarks, trans-boundary climate models, environmental policy filings, and scientific computing systems.
+            Decision-support tools managers and partners can use to decide where to protect next—spanning biosphere climate refugia, adaptation planning, and environmental policy.
           </p>
         </div>
 
@@ -123,6 +134,12 @@ export default function Projects() {
                     className="object-cover transition-transform duration-700 ease-out filter grayscale-[20%] group-hover:grayscale-0 brightness-[85%] group-hover:brightness-100 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#121212]/90 via-[#121212]/10 to-transparent opacity-60" />
+                  {project.comingSoon && (
+                    <div className="absolute top-3 left-3 z-10 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/20 backdrop-blur-md border border-emerald-400/40 text-[9px] font-mono uppercase tracking-wider text-emerald-300 font-semibold">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                      Coming Soon
+                    </div>
+                  )}
                 </div>
 
               {/* Content Container */}

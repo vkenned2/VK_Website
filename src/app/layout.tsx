@@ -14,13 +14,13 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Vishal Kennedy | Quantitative Ecology, Biodiversity Indicators & Conservation Policy",
+  title: "Vishal Kennedy | Spatial Ecology, Climate Adaptation & Conservation Policy",
   description:
-    "Vishal Kennedy — Ph.D. Candidate in Ecology & Evolutionary Biology at UT Knoxville (Armsworth Lab). Research in ecosystem representation, Global Biodiversity Framework indicators, species range shifts, and environmental policy.",
+    "Vishal Kennedy — Ph.D. Candidate in Ecology & Evolutionary Biology at UT Knoxville (Armsworth Lab). Building the evidence base for where nature needs room to move as climate changes: ecosystem representation, climate-driven range shifts, and protected-area planning across the U.S. and UNESCO biosphere regions.",
   openGraph: {
-    title: "Vishal Kennedy | Quantitative Ecology, Biodiversity Indicators & Conservation Policy",
+    title: "Vishal Kennedy | Spatial Ecology, Climate Adaptation & Conservation Policy",
     description:
-      "Vishal Kennedy — Ph.D. Candidate in Ecology & Evolutionary Biology at UT Knoxville (Armsworth Lab). Research in ecosystem representation, Global Biodiversity Framework indicators, species range shifts, and environmental policy.",
+      "Vishal Kennedy — Ph.D. Candidate in Ecology & Evolutionary Biology at UT Knoxville (Armsworth Lab). Building the evidence base for where nature needs room to move as climate changes across the U.S. and UNESCO biosphere regions.",
     url: "https://vishalkennedy.com",
     siteName: "Vishal Kennedy Portfolio",
     images: [

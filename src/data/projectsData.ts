@@ -32,9 +32,43 @@ export interface ProjectData {
 
 export const PROJECTS_DATA: ProjectData[] = [
   {
+    slug: "room-to-move-biosphere-dashboard",
+    title: "Room to Move: Will U.S. Biosphere Regions Keep Their Climates?",
+    tagline: "How biosphere regions can plan for climate refugia: an independent climate-adaptation screening of the 28 U.S. biosphere regions across core, buffer, and transition zones.",
+    category: "Decision Support & Biosphere Adaptation",
+    year: "2026",
+    overview: "An interactive climate-adaptation screening of all 28 U.S. biosphere regions asking where each region's present-day climate will exist by mid-century and late-century, and whether its core, buffer, and transition zones give nature room to move. Integrates UNESCO zonation records with LOCA2 statistically downscaled CMIP6 projections (~6 km grid, 16 climate models, SSP2-4.5 and SSP5-8.5) across ~16,600 grid cells, pairing forward climate-analog mapping with a live landscape sandbox and Resist-Accept-Direct (RAD) decision-support prompts for managers and partners.",
+    meta: [
+      { label: "Coverage", value: "All 28 U.S. Biosphere Regions (23 CONUS Climate-Analog Screened + 5 AK/HI/PR)" },
+      { label: "Climate Data", value: "LOCA2 Downscaled CMIP6 (~6 km), 16 Models, SSP2-4.5 & SSP5-8.5 (2041–2070, 2071–2100)" },
+      { label: "Audience", value: "U.S. Biosphere Network (USBN) Managers, Regional Partners, CASC & UNESCO Working Groups" },
+      { label: "Decision Framing", value: "Resist-Accept-Direct (RAD) Adaptation Planning & Interactive Landscape Sandbox" }
+    ],
+    role: "Lead Designer, Spatial Modeler & Developer. Conceived the adaptation screening, built the LOCA2 climate-analog pipeline, and engineered the interactive D3/Canvas dashboard.",
+    tools: ["LOCA2 CMIP6", "RCC-ACIS API", "D3.js & TopoJSON", "HTML5 Canvas", "Climate-Analog Velocity", "UNESCO Zonation", "RAD Framework"],
+    context: "Built for U.S. Biosphere Network (USBN) managers and partners to show how biosphere regions can plan for climate refugia across core, buffer, and transition zones.",
+    process: [
+      "Compile official core, buffer, and transition zone areas and resident counts for all 28 U.S. biosphere regions from UNESCO records.",
+      "Compute forward climate analogs (±0.25 °C temperature, ±10% precipitation within 300 km) across ~16,600 ~6 km LOCA2 grid cells.",
+      "Classify whether future matching climates stay in the core, shift to buffer or transition zones, leave the region, or disappear from the landscape.",
+      "Map region-level warming spread across 16 CMIP6 models and compare climate-shift distance against region radius.",
+      "Build an interactive landscape sandbox and Resist-Accept-Direct (RAD) decision-support guide for managers and partners."
+    ],
+    image: "/projects/room-to-move-biosphere-map.jpg",
+    workflowImage: null,
+    interactiveEmbed: "/interactive/room-to-move.html",
+    cta: {
+      text: "Open Full-Screen Dashboard",
+      link: "/interactive/room-to-move.html"
+    },
+    challenges: "Biosphere site managers and regional partners need place-based clarity on whether their core and buffer zones can hold shifting climates—or whether adaptation requires working across transition zones and beyond regional boundaries.",
+    solution: "Engineered a self-contained interactive screening tool with live LOCA2 recomputation, zone anatomy comparisons, 16-model warming spreads, an interactive landscape sandbox, and RAD prompts.",
+    outcome: "Delivered an actionable decision-support dashboard showing that ~60% of climate retained inside U.S. biosphere regions lands in transition zones, and 16 of 23 lower-48 regions see most of their climate move past their boundary by mid-century under moderate emissions."
+  },
+  {
     slug: "us-nationwide-representation-analysis-quality-framework",
-    title: "National Ecosystem Representation & 30x30 Benchmark (GBF Target 3)",
-    tagline: "Evaluated 210 USNVC ecosystem groups across PAD-US to benchmark GBF Target 3; revealed severe geographic bias (Western 4.1x, Eastern 3.3x vs Great Plains) and metric sensitivity.",
+    title: "National Ecosystem Representation & 30x30 Decision Support (GBF Target 3)",
+    tagline: "Tools managers and partners can use to decide where to protect next: evaluated 210 USNVC ecosystem groups across PAD-US, revealing severe geographic bias (Western 4.1x, Eastern 3.3x vs Great Plains) and target sensitivity.",
     category: "Conservation Indicators & Spatial Policy",
     year: "2022–Present",
     overview: "Compared 210 natural USNVC ecosystem Groups with PAD-US, verifying results across six hierarchical classification levels. Discovered that larger ecosystems receive proportionally less strict protection: a 10-fold larger ecosystem holds ~7.3 times strictly protected area (log-log slope 0.86, 95% CI 0.79 to 0.93), a finding that held across all classification checks. Demonstrated that ecosystem geography drives protection far more than endangerment: at identical size and rank, Western ecosystems hold 4.1x and Eastern 3.3x the strict protection of Great Plains ecosystems (Great Plains types cover 21.7% of the landscape but only 5.0% of the strict estate; conservation rank explains only 0.1% of variation). Revealed that protection definitions drastically alter compliance: 63% of ecosystem types reach 30% if multiple-use land counts, but only 19% under strict protection. Applying the species target rule to ecosystems would mandate protecting 58% of the U.S. landscape because 113 of 210 types are under 10,000 km², underscoring why ecosystems need targets of their own.",
@@ -65,11 +99,11 @@ export const PROJECTS_DATA: ProjectData[] = [
   },
   {
     slug: "distributional-policy-measurement-jurisdiction-attribution",
-    title: "Appalachian Climate Range Shifts & Multi-State Conservation Governance",
-    tagline: "Modeled shifting conservation responsibility across 13 Appalachian states for 270 vertebrates under 13 climate models and 4 SSP scenarios through 2050.",
-    category: "Spatial Modeling & Multi-Jurisdiction Policy",
+    title: "Where Will 270 Appalachian Vertebrates Need to Move by 2050?",
+    tagline: "Where will 270 Appalachian vertebrates need to move by 2050, and which protected areas and state boundaries stand in the way? Built for state wildlife action plans, land trusts, and corridor planning.",
+    category: "Adaptation Planning & Corridor Governance",
     year: "2024–2026",
-    overview: "Evaluated how conservation responsibility is shared among 13 Appalachian states as species move under climate change. Modeled niche projections from Barve et al. for 270 vertebrates under 13 climate models and four Shared Socioeconomic Pathways (SSPs) through 2050. Employed a quasi-experimental matching design (174 matched clusters across reporting vintages) benchmarked against null models, with variance decomposition isolating where reporting biases originate. Formulated a multi-jurisdiction burden-attribution model combining Circuitscape connectivity and spatial network simulation with Herfindahl-Hirschman (HHI) concentration and Pielou evenness indices to quantify trans-boundary governance spillover across regulatory boundaries no single authority spans.",
+    overview: "Answers a core adaptation planning question for state wildlife action plans (SWAPs), land trusts, and regional corridor planners: where will 270 Appalachian vertebrates need to move by 2050, and which protected areas and state boundaries stand in the way? Evaluated how conservation responsibility shifts across 13 Appalachian states under 13 climate models and four Shared Socioeconomic Pathways (SSPs) through 2050. Employed a quasi-experimental matching design (174 matched clusters across reporting vintages) paired with null-model counterfactuals, Circuitscape connectivity, and Herfindahl-Hirschman (HHI) concentration and Pielou evenness indices to give managers and partners actionable decision support across regulatory boundaries.",
     meta: [
       { label: "Scope", value: "13 Appalachian States, 270 Vertebrate Species, 13 Climate Models, 4 SSP Scenarios" },
       { label: "Methodologies", value: "Ecological Niche Modeling, Matching Estimators (174 clusters), Null Models, Circuitscape, HHI & Pielou Indices" },

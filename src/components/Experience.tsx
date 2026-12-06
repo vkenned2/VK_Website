@@ -32,7 +32,7 @@ const EXPERIENCES: ExperienceItem[] = [
       "**Geographic Disparity vs. Threat Status**: Geography matters far more than endangerment: Western ecosystems have **4.1x** and Eastern **3.3x** the strict protection of Great Plains ecosystems. Great Plains types cover **21.7% of the landscape but only 5.0% of the strict estate**, while conservation rank explains only **0.1%** of variation.",
       "**Policy Target Sensitivity & GBF Target 3**: 63% of ecosystem types meet 30% if multiple-use land counts, but only **19% under strict protection**. Applying the species target rule to ecosystems would mandate protecting **58% of the U.S. landscape** (113 of 210 types are <10,000 km²), proving ecosystems need targets of their own.",
       "**Forest Certification & Policy Uptake**: Provided figures to NatureServe for the **Forest Stewardship Council (FSC) annual meeting** as FSC considers adding ecosystem status to forest certification; shared follow-up longleaf pine modeling with Gwen Iacona at ASU; invited talk at **George Wright Society 2027**.",
-      "**Chapter 3 (Appalachian Trans-boundary Climate Shifts)**: Modeled shifting conservation responsibility across 13 Appalachian states for 270 vertebrates under 13 climate models and 4 SSP scenarios through 2050 (Barve et al. niche models, Circuitscape, HHI concentration, and Pielou evenness indices).",
+      "**Chapter 3 — Where will 270 Appalachian vertebrates need to move by 2050, and which protected areas and state boundaries stand in the way?**: Designed for **state wildlife action plans, land trusts, and corridor planning**, modeling shifting conservation responsibility across 13 Appalachian states under 13 climate models and 4 SSP scenarios (Barve et al. niche models, Circuitscape, HHI concentration, and Pielou evenness).",
       "**Chapter 1 (Evolutionary Morphology)**: Investigated moss calyptra morphology with Jessica Budke, submitted to *The Bryologist*."
     ],
     tags: ["GBF Target 3", "210 USNVC Groups", "PAD-US v4.1", "Log-Log Scaling (Slope 0.86)", "FSC Forest Certification", "Longleaf Pine (ASU)", "270 Vertebrate Taxa", "Circuitscape", "NatureServe & USGS"]
@@ -47,7 +47,7 @@ const EXPERIENCES: ExperienceItem[] = [
     typeLabel: "National Policy Board & Governance",
     impactMetric: "National Gap Analysis & UNESCO MAB Nominee (2026)",
     highlights: [
-      "Serve on the **National Policy Board** and **Youth Core Committee** of the U.S. Biosphere Network; nominated by the Network for the **UNESCO MAB Young Scientists Award (2026)**.",
+      "Serve on the **National Policy Board**, **Youth Core Committee**, and as a **focal point** of the U.S. Biosphere Network; nominated by the Network for the **UNESCO MAB Young Scientists Award (2026)** and selected for the **February 2027 UN delegate trip**.",
       "Authored the **national gap analysis** behind the Network’s policy position and briefed senior federal agency leaders, a federal climate science center, and UNESCO working groups on national conservation target performance.",
       "Presented ecosystem representation research directly to the U.S. Biosphere Network in 2026."
     ],
@@ -174,7 +174,7 @@ export default function Experience() {
             Professional <span className="font-semibold">Experience.</span>
           </h2>
           <p className="text-[#86868b] text-sm md:text-base font-light leading-relaxed">
-            Quantitative ecology, ecosystem representation benchmarks, trans-boundary climate modeling, and environmental policy translation.
+            Actionable science, co-production with managers and partners, climate adaptation planning, and decision-support tools managers can use to decide where to protect next.
           </p>
 
           {/* Filter Pills */}

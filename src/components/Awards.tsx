@@ -55,7 +55,7 @@ const AWARDS: AwardItem[] = [
   },
   {
     year: "2026",
-    title: "Elected Student Representative, Executive Committee",
+    title: "Student Representative-Elect, Executive Committee",
     organization: "IALE North America (International Association for Landscape Ecology)",
     description: "Elected to the Executive Committee to represent student and early-career researchers across North American landscape ecology and policy.",
     badge: "Elected Leadership",
@@ -104,13 +104,37 @@ const CERTIFICATIONS = [
   { title: "Administrative & Regulatory Policy Training", issuer: "Baker School of Public Policy & Public Affairs", year: "2024–2025" },
 ];
 
-const PRESENTATIONS = [
+interface PresentationItem {
+  title: string;
+  venue: string;
+  location: string;
+  year: string;
+  type: string;
+  summary?: string;
+}
+
+const PRESENTATIONS: PresentationItem[] = [
   {
     title: "Invited Talk: Ecosystem Representation Across Public and Private Lands",
     venue: "George Wright Society Biennial Conference",
     location: "Invited Speaker",
     year: "2027",
     type: "Invited Conference Talk"
+  },
+  {
+    title: "Observational Matching & Climate Adaptation Performance",
+    venue: "Southeast Climate Adaptation Science Center (SE CASC)",
+    location: "Regional Science Briefing",
+    year: "2025",
+    type: "Climate Briefing",
+    summary: "Briefed SE CASC leadership, federal science coordinators, and regional conservation partners on observational matching results testing how existing protected areas perform under climate-driven range shifts. Showed managers where current protection holds up and where reporting artifacts mask gaps—giving CASC partners an actionable baseline for adaptation planning and corridor investments."
+  },
+  {
+    title: "National Gap Analysis & Climate Refugia Briefing",
+    venue: "U.S. Biosphere Network & UNESCO Working Groups",
+    location: "Washington, DC",
+    year: "2026",
+    type: "Climate & Policy Briefing"
   },
   {
     title: "Distributional Measurement of National Policy Target Attainment Across Governance Tiers",
@@ -120,25 +144,11 @@ const PRESENTATIONS = [
     type: "Keynote Address"
   },
   {
-    title: "National Gap Analysis & Policy Target Performance Briefing",
-    venue: "U.S. Biosphere Network & UNESCO Working Groups",
-    location: "Washington, DC",
-    year: "2026",
-    type: "Executive Briefing"
-  },
-  {
     title: "Incorporating Ecosystem Representation into Forest Stewardship Standards",
     venue: "Forest Stewardship Council (FSC) Annual Meeting (via NatureServe)",
     location: "Annual Meeting Policy Briefing",
     year: "2025",
     type: "Policy & Standards Briefing"
-  },
-  {
-    title: "Observational Matching & Climate Adaptation Performance",
-    venue: "Southeast Climate Adaptation Science Center",
-    location: "Regional Science Briefing",
-    year: "2025",
-    type: "Agency Briefing"
   },
   {
     title: "Converting Analytical Results into Federal Regulatory Comment",
@@ -273,6 +283,11 @@ export default function Awards() {
                     <p className="text-xs text-[#86868b]">
                       {talk.venue} • <span className="text-white/60">{talk.location}</span>
                     </p>
+                    {talk.summary && (
+                      <p className="text-xs text-white/75 font-light leading-relaxed mt-2 pt-2 border-t border-white/5">
+                        {talk.summary}
+                      </p>
+                    )}
                   </div>
                 ))}
               </div>
