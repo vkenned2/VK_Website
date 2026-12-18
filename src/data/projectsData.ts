@@ -130,6 +130,40 @@ export const PROJECTS_DATA: ProjectData[] = [
     outcome: "Provided state and federal conservation planners with defensible trans-boundary attribution frameworks and delivered the student keynote at IALE-North America 2026."
   },
   {
+    slug: "sacred-groves-western-ghats",
+    title: "Sacred Groves & Living Knowledge: Western Ghats",
+    tagline: "Field work with indigenous communities and local liaisons in India's Western Ghats on plant diversity, traditional ecological knowledge, and sacred groves—culminating in Ecoscience (2023).",
+    category: "Field Ecology & Traditional Knowledge",
+    year: "2023",
+    overview: "Spent roughly a year in the central Western Ghats of Karnataka—a 1,600 km UNESCO World Heritage Site and global biodiversity hotspot—hosted by the Manipal Centre for Natural Sciences (MAHE) under Dr. Vivek Pandi. Worked alongside indigenous tribal communities and village liaisons to document which plants communities know, name, use, and protect inside sacred groves: small old-growth forest patches preserved outside formal protected areas through local custom and belief. Paired community-guided surveys with herbarium verification and fed field records into the first comprehensive national estimate of India's climbing flora (2,624 species across 585 genera and 104 APG IV plant families from 100+ sources), published in Ecoscience (2023).",
+    meta: [
+      { label: "Where", value: "Central Western Ghats, Karnataka, India" },
+      { label: "Host & Mentor", value: "Manipal Centre for Natural Sciences (MAHE) · Dr. Vivek Pandi" },
+      { label: "Synthesis Scale", value: "2,624 Climbing Plant Species, 585 Genera, 104 Families (APG IV), 100+ Sources" },
+      { label: "Publication", value: "Pandi et al. (2023), Ecoscience 29(4): 325–343 (incl. Kennedy VN)" }
+    ],
+    role: "Field Ecologist & Co-Author. Conducted cross-cultural botanical fieldwork with tribal communities and local liaisons, documented sacred grove plant diversity and traditional knowledge, and contributed field records to the national climbing-plant synthesis.",
+    tools: ["Field Botany", "Traditional Ecological Knowledge", "Community Engagement", "Plant Identification", "Biodiversity Data Synthesis", "Cross-Cultural Fieldwork", "APG IV Taxonomy"],
+    context: "Field project at the Manipal Centre for Natural Sciences (MAHE) demonstrating how community-held knowledge and sacred forest refugia close taxonomic gaps left by conventional inventories.",
+    process: [
+      "Listen: Built trust with tribal communities through local liaisons; recorded plant names, uses, and stories in their own terms.",
+      "Walk the grove: Surveyed sacred groves and surrounding forest with community members as guides, noting species and how each grove is cared for.",
+      "Name & verify: Matched local knowledge to scientific identification and cross-checked against herbarium and published records.",
+      "Synthesize: Fed field records into a national dataset of 2,624 climbing plants across 585 genera and 104 APG IV families, closing gaps that ecological inventories miss."
+    ],
+    image: "/projects/sacred-groves-western-ghats.jpg",
+    workflowImage: null,
+    interactiveEmbed: "/interactive/sacred-groves-western-ghats.html",
+    interactiveLabel: "Field Project Story",
+    cta: {
+      text: "Open Full-Screen Story",
+      link: "/interactive/sacred-groves-western-ghats.html"
+    },
+    challenges: "Roughly two-thirds of India's climbing plants are woody lianas, a group that ecological inventories or taxonomic records alone consistently undercount, while oral plant knowledge held in sacred grove traditions is at risk as customs erode.",
+    solution: "Paired scientific botanical surveys and herbarium cross-checks with community-guided walks through sacred groves and traditional ecological knowledge recorded alongside local liaisons.",
+    outcome: "Co-authored the first full taxonomic estimate of India's climbing flora in Ecoscience (2023), synthesizing 2,624 species across 585 genera and 104 families from over 100 sources and field records."
+  },
+  {
     slug: "environmental-policy-tribal-comanagement-leadership",
     title: "Federal Environmental Policy, Permitting Compliance & Statutory Analysis",
     tagline: "3rd place nationally for NWF policy memo on Mississippi River Basin flood resilience; co-authored USFWS comment letter on Okefenokee National Wildlife Refuge.",
@@ -253,39 +287,5 @@ export const PROJECTS_DATA: ProjectData[] = [
     challenges: "Creating ML models and AI workflows that combine rigorous computational performance with transparent, accessible adoption for researchers.",
     solution: "Built modular Python/PyTorch computer vision architectures and structured hands-on educational curricula for structured prompting and source verification.",
     outcome: "Published peer-reviewed ML paper with ORNL collaborators, deployed a full-stack Gemini agent, and trained 500+ campus researchers."
-  },
-  {
-    slug: "sacred-groves-western-ghats",
-    title: "Sacred Groves & Living Knowledge: Western Ghats",
-    tagline: "Field work with indigenous communities and local liaisons in India's Western Ghats on plant diversity, traditional ecological knowledge, and sacred groves—culminating in Ecoscience (2023).",
-    category: "Field Ecology & Traditional Knowledge",
-    year: "2023",
-    overview: "Spent roughly a year in the central Western Ghats of Karnataka—a 1,600 km UNESCO World Heritage Site and global biodiversity hotspot—hosted by the Manipal Centre for Natural Sciences (MAHE) under Dr. Vivek Pandi. Worked alongside indigenous tribal communities and village liaisons to document which plants communities know, name, use, and protect inside sacred groves: small old-growth forest patches preserved outside formal protected areas through local custom and belief. Paired community-guided surveys with herbarium verification and fed field records into the first comprehensive national estimate of India's climbing flora (2,624 species across 585 genera and 104 APG IV plant families from 100+ sources), published in Ecoscience (2023).",
-    meta: [
-      { label: "Where", value: "Central Western Ghats, Karnataka, India" },
-      { label: "Host & Mentor", value: "Manipal Centre for Natural Sciences (MAHE) · Dr. Vivek Pandi" },
-      { label: "Synthesis Scale", value: "2,624 Climbing Plant Species, 585 Genera, 104 Families (APG IV), 100+ Sources" },
-      { label: "Publication", value: "Pandi et al. (2023), Ecoscience 29(4): 325–343 (incl. Kennedy VN)" }
-    ],
-    role: "Field Ecologist & Co-Author. Conducted cross-cultural botanical fieldwork with tribal communities and local liaisons, documented sacred grove plant diversity and traditional knowledge, and contributed field records to the national climbing-plant synthesis.",
-    tools: ["Field Botany", "Traditional Ecological Knowledge", "Community Engagement", "Plant Identification", "Biodiversity Data Synthesis", "Cross-Cultural Fieldwork", "APG IV Taxonomy"],
-    context: "Field project at the Manipal Centre for Natural Sciences (MAHE) demonstrating how community-held knowledge and sacred forest refugia close taxonomic gaps left by conventional inventories.",
-    process: [
-      "Listen: Built trust with tribal communities through local liaisons; recorded plant names, uses, and stories in their own terms.",
-      "Walk the grove: Surveyed sacred groves and surrounding forest with community members as guides, noting species and how each grove is cared for.",
-      "Name & verify: Matched local knowledge to scientific identification and cross-checked against herbarium and published records.",
-      "Synthesize: Fed field records into a national dataset of 2,624 climbing plants across 585 genera and 104 APG IV families, closing gaps that ecological inventories miss."
-    ],
-    image: "/projects/sacred-groves-western-ghats.jpg",
-    workflowImage: null,
-    interactiveEmbed: "/interactive/sacred-groves-western-ghats.html",
-    interactiveLabel: "Field Project Story",
-    cta: {
-      text: "Open Full-Screen Story",
-      link: "/interactive/sacred-groves-western-ghats.html"
-    },
-    challenges: "Roughly two-thirds of India's climbing plants are woody lianas, a group that ecological inventories or taxonomic records alone consistently undercount, while oral plant knowledge held in sacred grove traditions is at risk as customs erode.",
-    solution: "Paired scientific botanical surveys and herbarium cross-checks with community-guided walks through sacred groves and traditional ecological knowledge recorded alongside local liaisons.",
-    outcome: "Co-authored the first full taxonomic estimate of India's climbing flora in Ecoscience (2023), synthesizing 2,624 species across 585 genera and 104 families from over 100 sources and field records."
   }
 ];

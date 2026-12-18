@@ -50,6 +50,16 @@ const PROJECTS: Project[] = [
   },
   {
     id: "04",
+    title: "Sacred Groves & Living Knowledge: Western Ghats",
+    category: "Field Ecology & Traditional Knowledge",
+    year: "2023",
+    description: "Fieldwork with indigenous communities in India's Western Ghats on plant diversity, traditional ecological knowledge, and sacred groves (Ecoscience, 2023).",
+    tags: ["Western Ghats", "Sacred Groves", "Traditional Knowledge", "Ecoscience 2023", "Field Botany"],
+    image: "/projects/sacred-groves-western-ghats.jpg",
+    link: "/projects/sacred-groves-western-ghats",
+  },
+  {
+    id: "05",
     title: "Federal Environmental Policy, Permitting Compliance & Statutory Analysis",
     category: "Environmental Law & Regulatory Comment",
     year: "2023–Present",
@@ -59,7 +69,7 @@ const PROJECTS: Project[] = [
     link: "/projects/environmental-policy-tribal-comanagement-leadership",
   },
   {
-    id: "05",
+    id: "06",
     title: "NWF EcoLeaders Platform Strategy & Conservation Analytics",
     category: "Behavioral Analytics & Conservation Leadership",
     year: "2025",
@@ -69,7 +79,7 @@ const PROJECTS: Project[] = [
     link: "/projects/nwf-ecoleader-fellowship",
   },
   {
-    id: "06",
+    id: "07",
     title: "AI Adoption Parity Index & Exposure-Adjusted Distributions",
     category: "Open Analysis & Causal Metrics",
     year: "2026",
@@ -79,7 +89,7 @@ const PROJECTS: Project[] = [
     link: "/projects/ai-adoption-parity-index",
   },
   {
-    id: "07",
+    id: "08",
     title: "Applied AI Systems, Scientific ML Pipelines & Technical Enablement",
     category: "Applied AI & Scientific Computing",
     year: "2024–2025",
@@ -87,16 +97,6 @@ const PROJECTS: Project[] = [
     tags: ["ORNL Publication", "IOP ML: Science & Tech", "Google Gemini API", "PyTorch", "Perplexity AI"],
     image: "/projects/gemini-ai-systems.png",
     link: "/projects/applied-ai-systems-machine-learning-adoption",
-  },
-  {
-    id: "08",
-    title: "Sacred Groves & Living Knowledge: Western Ghats",
-    category: "Field Ecology & Traditional Knowledge",
-    year: "2023",
-    description: "Fieldwork with indigenous communities in India's Western Ghats on plant diversity, traditional ecological knowledge, and sacred groves (Ecoscience, 2023).",
-    tags: ["Western Ghats", "Sacred Groves", "Traditional Knowledge", "Ecoscience 2023", "Field Botany"],
-    image: "/projects/sacred-groves-western-ghats.jpg",
-    link: "/projects/sacred-groves-western-ghats",
   },
 ];
 
