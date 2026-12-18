@@ -88,6 +88,16 @@ const PROJECTS: Project[] = [
     image: "/projects/gemini-ai-systems.png",
     link: "/projects/applied-ai-systems-machine-learning-adoption",
   },
+  {
+    id: "08",
+    title: "Sacred Groves & Living Knowledge: Western Ghats",
+    category: "Field Ecology & Traditional Knowledge",
+    year: "2023",
+    description: "Fieldwork with indigenous communities in India's Western Ghats on plant diversity, traditional ecological knowledge, and sacred groves (Ecoscience, 2023).",
+    tags: ["Western Ghats", "Sacred Groves", "Traditional Knowledge", "Ecoscience 2023", "Field Botany"],
+    image: "/projects/sacred-groves-western-ghats.jpg",
+    link: "/projects/sacred-groves-western-ghats",
+  },
 ];
 
 export default function Projects() {

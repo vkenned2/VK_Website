@@ -150,7 +150,7 @@ export default function ProjectPage() {
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
                   <span className="text-xs uppercase tracking-[0.2em] text-white/90 font-medium">
-                    Live Interactive Audit Tool
+                    {project.interactiveLabel || "Live Interactive Audit Tool"}
                   </span>
                 </div>
                 <a

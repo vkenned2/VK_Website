@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sacred Groves and Living Knowledge | Western Ghats | Vishal Kennedy</title>
+<meta name="description" content="Field work with indigenous communities in India's Western Ghats on plant diversity, traditional knowledge and sacred groves. Manipal Centre for Natural Sciences.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#14261c;
+    --moss:#2f4a35;
+    --leaf:#6f8f4e;
+    --ochre:#c8893a;
+    --laterite:#a2472b;
+    --paper:#f4efe4;
+    --ink:#1d1d1b;
+    --muted:#6b6a63;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px}
+  img{display:block;width:100%;height:100%;object-fit:cover}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;letter-spacing:-.01em}
+
+  /* HERO */
+  .hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+  .hero img{position:absolute;inset:0;filter:saturate(1.05) brightness(.62)}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,38,28,0) 30%,rgba(20,38,28,.92) 100%)}
+  .hero .wrap{position:relative;z-index:2;padding-bottom:72px}
+  .tag{display:inline-block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;border:1px solid rgba(255,255,255,.5);padding:6px 12px;border-radius:40px;margin-bottom:22px}
+  .hero h1{font-size:clamp(42px,7vw,88px);font-weight:800;max-width:900px}
+  .hero h1 em{font-style:italic;font-weight:400;color:#e9c48c}
+  .hero p{max-width:620px;margin-top:20px;font-size:19px;opacity:.92}
+  .meta{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;font-size:14px;opacity:.85}
+  .meta b{display:block;font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+
+  /* INTRO split */
+  section{padding:96px 0}
+  .split{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+  .kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--laterite);font-weight:600;margin-bottom:14px}
+  .split h2{font-size:clamp(32px,4vw,46px);color:var(--forest)}
+  .split p{margin-top:18px;color:#3a3a36}
+  .photo-stack{position:relative;height:520px}
+  .photo-stack figure{position:absolute;overflow:hidden;border-radius:4px;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+  .photo-stack .a{inset:0 18% 22% 0}
+  .photo-stack .b{inset:44% 0 0 38%;border:8px solid var(--paper)}
+
+  /* NUMBERS band */
+  .band{background:var(--forest);color:var(--paper);padding:72px 0}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .stat{border-left:2px solid var(--ochre);padding-left:18px}
+  .stat .n{font-family:Fraunces,serif;font-size:clamp(36px,4.6vw,56px);font-weight:600;color:#e9c48c}
+  .stat .l{font-size:14px;opacity:.8;margin-top:4px}
+  .band .note{margin-top:34px;font-size:14px;opacity:.65}
+
+  /* APPROACH */
+  .approach h2{font-size:clamp(30px,3.6vw,42px);color:var(--forest);max-width:620px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:44px;background:#d9d1bf}
+  .step{background:var(--paper);padding:30px 24px}
+  .step .i{font-family:Fraunces,serif;font-size:15px;color:var(--laterite);font-weight:600}
+  .step h3{font-size:22px;margin:12px 0 10px;color:var(--moss)}
+  .step p{font-size:15px;color:#4a4a44}
+
+  /* GROVE feature */
+  .grove{position:relative;color:#fff;padding:0}
+  .grove-inner{display:grid;grid-template-columns:1.2fr 1fr;min-height:560px}
+  .grove-img{position:relative}
+  .grove-text{background:var(--moss);padding:72px 56px;display:flex;flex-direction:column;justify-content:center}
+  .grove-text .kicker{color:#e9c48c}
+  .grove-text h2{font-size:clamp(30px,3.4vw,40px)}
+  .grove-text p{margin-top:16px;opacity:.9}
+  .grove-text ul{margin-top:22px;list-style:none}
+  .grove-text li{padding:10px 0;border-top:1px solid rgba(255,255,255,.18);font-size:15px}
+  .grove-text li span{color:#e9c48c;font-weight:600;margin-right:8px}
+
+  /* PUBLICATION */
+  .pub{background:#ebe3d2}
+  .pub-card{display:grid;grid-template-columns:160px 1fr;gap:36px;background:var(--paper);padding:44px;border-radius:6px;border-top:6px solid var(--laterite)}
+  .pub-badge{font-family:Fraunces,serif;color:var(--forest)}
+  .pub-badge .y{font-size:56px;font-weight:800;line-height:1}
+  .pub-badge .j{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+  .pub-card h3{font-size:clamp(24px,2.8vw,32px);color:var(--forest)}
+  .authors{margin-top:12px;font-size:14px;color:var(--muted)}
+  .authors strong{color:var(--ink)}
+  .pub-card p.sum{margin-top:18px;font-size:16px}
+  .btn{display:inline-block;margin-top:24px;padding:12px 22px;background:var(--forest);color:#fff;text-decoration:none;font-size:14px;font-weight:600;border-radius:40px;transition:background .2s}
+  .btn:hover{background:var(--laterite)}
+
+  /* GALLERY */
+  .gallery h2{font-size:clamp(28px,3.4vw,38px);color:var(--forest);margin-bottom:32px}
+  .grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:180px;gap:10px}
+  .grid figure{position:relative;overflow:hidden;border-radius:4px}
+  .grid figure img{transition:transform .6s ease}
+  .grid figure:hover img{transform:scale(1.05)}
+  .grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+  .g1{grid-column:span 4;grid-row:span 2}
+  .g2{grid-column:span 2;grid-row:span 2}
+  .g3{grid-column:span 2}
+  .g4{grid-column:span 2}
+  .g5{grid-column:span 2}
+
+  /* TAKEAWAY + footer */
+  .take{text-align:center}
+  .take blockquote{font-family:Fraunces,serif;font-size:clamp(24px,3.2vw,36px);color:var(--forest);max-width:860px;margin:0 auto;line-height:1.3}
+  .skills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:36px}
+  .skills span{font-size:13px;padding:8px 14px;border:1px solid #c9bfa8;border-radius:40px;color:var(--moss)}
+  footer{background:var(--forest);color:rgba(244,239,228,.7);padding:40px 0;font-size:12px}
+  footer a{color:#e9c48c}
+  footer .credits{margin-top:10px;line-height:1.7}
+
+  @media (max-width:860px){
+    .split,.grove-inner,.pub-card{grid-template-columns:1fr}
+    .photo-stack{height:380px}
+    .stats{grid-template-columns:repeat(2,1fr);row-gap:36px}
+    .steps{grid-template-columns:1fr 1fr}
+    .grove-img{min-height:320px}
+    .grove-text{padding:48px 28px}
+    .grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}
+    .g1,.g2,.g3,.g4,.g5{grid-column:span 2;grid-row:span 1}
+    .g1{grid-row:span 2}
+    section{padding:72px 0}
+  }
+  @media (max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Western_Ghat_(11).jpg?width=2000" alt="Forested ridges of the Western Ghats, Karnataka">
+  <div class="wrap">
+    <span class="tag">Field Project &middot; Western Ghats, India</span>
+    <h1>Sacred Groves &amp; <em>Living Knowledge</em></h1>
+    <p>Working alongside indigenous communities and local liaisons to document plant diversity, traditional ecological knowledge, and the sacred forests that have protected both for generations.</p>
+    <div class="meta">
+      <div><b>Where</b>Central Western Ghats, Karnataka</div>
+      <div><b>Host</b>Manipal Centre for Natural Sciences, MAHE</div>
+      <div><b>Mentor</b>Dr. Vivek Pandi</div>
+      <div><b>Output</b>Ecoscience, 2023</div>
+    </div>
+  </div>
+</header>
+
+<!-- CONTEXT -->
+<section>
+  <div class="wrap split">
+    <div>
+      <div class="kicker">The setting</div>
+      <h2>One of the oldest mountain ranges on Earth, and one of its richest.</h2>
+      <p>The Western Ghats run 1,600 km along India's west coast and are a UNESCO World Heritage Site and a global biodiversity hotspot. Much of that diversity survives outside formal protected areas, in small forest patches that local communities have kept intact for centuries because they are sacred.</p>
+      <p>At the Manipal Centre for Natural Sciences, I spent about a year in this landscape: in the field with tribal communities and village liaisons, learning which plants they know, name, use and protect, and why.</p>
+    </div>
+    <div class="photo-stack">
+      <figure class="a"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Virgin_forest_of_Western_Ghats.jpg?width=1200" alt="Stream through evergreen forest, Dakshina Kannada"></figure>
+      <figure class="b"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flowers_of_India_(2014)_2152.jpg?width=900" alt="Wild Impatiens flowers of the Western Ghats"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<div class="band">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="n">2,624</div><div class="l">climbing plant species documented for India</div></div>
+      <div class="stat"><div class="n">585</div><div class="l">genera</div></div>
+      <div class="stat"><div class="n">104</div><div class="l">plant families (APG IV)</div></div>
+      <div class="stat"><div class="n">100+</div><div class="l">sources synthesized across a century</div></div>
+    </div>
+    <p class="note">From Pandi et al. (2023), Ecoscience. Roughly two-thirds of India's climbers are woody lianas, a group that inventories alone consistently undercount.</p>
+  </div>
+</div>
+
+<!-- APPROACH -->
+<section class="approach">
+  <div class="wrap">
+    <div class="kicker">How the work ran</div>
+    <h2>Knowledge first held by people, then verified in the field and the record.</h2>
+    <div class="steps">
+      <div class="step"><div class="i">01</div><h3>Listen</h3><p>Built trust with tribal communities through local liaisons; recorded plant names, uses, and stories in their own terms.</p></div>
+      <div class="step"><div class="i">02</div><h3>Walk the grove</h3><p>Surveyed sacred groves and surrounding forest with community members as guides, noting species and how each grove is cared for.</p></div>
+      <div class="step"><div class="i">03</div><h3>Name &amp; verify</h3><p>Matched local knowledge to scientific identification and cross-checked against herbarium and published records.</p></div>
+      <div class="step"><div class="i">04</div><h3>Synthesize</h3><p>Fed field records into a national dataset of climbing plants, closing gaps that ecological inventories miss.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SACRED GROVES FEATURE -->
+<section class="grove">
+  <div class="grove-inner">
+    <div class="grove-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_in_Sacred_Grove_in_Machal,_Sahyadris,_Ratnagiri_District,_Maharashtra_IMG20250322165427_03.jpg?width=1600" alt="A small shrine inside a sacred grove in the Western Ghats" style="position:absolute;inset:0"></div>
+    <div class="grove-text">
+      <div class="kicker">Why sacred groves</div>
+      <h2>Conservation that predates conservation.</h2>
+      <p>Each grove is tied to a local deity, and custom forbids cutting or clearing. The result is a network of old-growth refuges held together by belief, not by fences.</p>
+      <ul>
+        <li><span>Refugia</span>Shelter endemic and threatened plants in farmed landscapes</li>
+        <li><span>Water</span>Often guard springs, ponds and streams that villages rely on</li>
+        <li><span>Memory</span>Hold plant knowledge passed down orally, at risk as customs erode</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATION -->
+<section class="pub">
+  <div class="wrap">
+    <div class="kicker">Publication</div>
+    <div class="pub-card">
+      <div class="pub-badge"><div class="y">2023</div><div class="j">Ecoscience<br>29(4): 325&ndash;343</div></div>
+      <div>
+        <h3>Taxonomic Estimates of Climbing Plants in India: How Many Species are Out There?</h3>
+        <p class="authors">Pandi V, Babu KN, Anbarashan M, Reddy CS, Borgohain J, Shynyan K, Mathew AA, Rakshith H, Joseph J, <strong>Kennedy VN</strong>, Parthasarathy N</p>
+        <p class="sum">The first full estimate of India's climbing flora, built from more than 100 published and unpublished sources plus field records. It shows that relying on ecological inventories or taxonomic records alone significantly underestimates climber diversity, a gap that local knowledge and on-the-ground survey help close.</p>
+        <a class="btn" href="https://researcher.manipal.edu/en/publications/taxonomic-estimates-of-climbing-plants-in-india-how-many-species-/" target="_blank" rel="noopener">Read the paper &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="kicker">The landscape</div>
+    <h2>Forests, groves and the people of the Ghats</h2>
+    <div class="grid">
+      <figure class="g1"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Western_Ghats_of_India-_A_UNESCO_world_heritage_site.jpg?width=1600" alt="Agumbe, Western Ghats" loading="lazy"><figcaption>Agumbe, Karnataka</figcaption></figure>
+      <figure class="g2"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Halakki_Vokkaligas_(_Uttara_Kannada_Tribe).jpg?width=900" alt="Halakki Vokkaliga woman, Uttara Kannada" loading="lazy"><figcaption>Halakki Vokkaliga community, Uttara Kannada</figcaption></figure>
+      <figure class="g3"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Durgawadi_ambe_hatvij,_Junnar,_pune_(2)_21.jpg?width=900" alt="Durgawadi sacred grove" loading="lazy"><figcaption>Durgawadi sacred grove</figcaption></figure>
+      <figure class="g4"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Shirlalu_village_-_Belthangady_taluk_-_Western_Ghats.jpg?width=900" alt="Shirlalu village, Belthangady" loading="lazy"><figcaption>Belthangady, Dakshina Kannada</figcaption></figure>
+      <figure class="g5"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Forests_of_Western_Ghats_at_Hornadu_01.JPG?width=900" alt="Forests at Horanadu" loading="lazy"><figcaption>Horanadu forests</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TAKEAWAY -->
+<section class="take">
+  <div class="wrap">
+    <blockquote>The most complete species lists come from pairing scientific survey with the people who have lived alongside these plants for generations.</blockquote>
+    <div class="skills">
+      <span>Community engagement</span><span>Traditional ecological knowledge</span><span>Field botany</span><span>Plant identification</span><span>Biodiversity data synthesis</span><span>Cross-cultural fieldwork</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; Vishal Kennedy &middot; <a href="https://vishalkennedy.com">vishalkennedy.com</a></div>
+    <div class="credits">Photos via Wikimedia Commons: Bharathesha Alasandemajalu (hero); Chidambara (stream); Davidvraju (Impatiens); Rohitjahnavi (grove shrine); Pranav jadhav 11 (Agumbe); Nikhil More (Durgawadi); R4A2DS5C1 (Belthangady); Halakki Vokkaligas and Horanadu images from their Commons pages. Used under their Creative Commons licenses.</div>
+  </div>
+</footer>
+
+</body>
+</html>
