@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import BrachioEasterEgg from "./BrachioEasterEgg";
 
 interface Project {
   id: string;
@@ -189,6 +190,7 @@ export default function Projects() {
             </motion.div>
           );
         })}
+          <BrachioEasterEgg index={PROJECTS.length} />
         </div>
 
         {/* Footer Contact Call to Action */}
